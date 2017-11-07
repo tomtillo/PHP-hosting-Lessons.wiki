@@ -22,7 +22,11 @@ HTTP_USER_AGENT = Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (K
 ````
 or sometime when Google Bots crawl your page - 
 
-```HTTP_USER_AGENT = Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)```
+``` HTTP_USER_AGENT = Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html) ```
+
+or Bing bots come to your site.
+
+``` HTTP_USER_AGENT = Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm) ```
 
 Usually this means - Its a browser and a normal browsing session. 
 **Remember -** - The USER_AGENT string can be faked by a script ( by explicitly writing it into its header )

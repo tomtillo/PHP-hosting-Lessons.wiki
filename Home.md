@@ -54,7 +54,9 @@ per month to be indexed by google.
 
 Reference : https://support.google.com/webmasters/answer/6066468
 
-**Step 2.** Submit to Google search engine index
+**Step 2.** Submit to Google search console URL crawler
+
+( https://www.google.com/webmasters/tools/submit-url ) You need to set up a google webmaster account first .
 
 ### Redirect problems in Chrome - The nasty favicon.ico call by browser
 Check out the simple solution to this- 

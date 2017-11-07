@@ -12,7 +12,7 @@ Passing session variables from one page to other using session Variables
 ***
 
 ### Lots of Traffic - From Where ???
-Once you set up your 
+Once you set up your site, 
 1. Set up your robots.txt
 2. Find who is visiting your site ( USER_AGENT)
 ```
@@ -50,7 +50,7 @@ Force a crawl of google spiders on your site. ( You can give the base url or the
 Note : You can request for 
 * 500 direct pages and 
 * 10 pages **plus** its linked pages  
-to be indexed per month to be indexed by google.
+per month to be indexed by google.
 
 Reference : https://support.google.com/webmasters/answer/6066468
 

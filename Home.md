@@ -33,3 +33,7 @@ Usually this means - Its a browser and a normal browsing session.
 
 ### SEO Tips
 
+
+### Redirect problems in Chrome - The nasty favicon.ico call by browser
+Check out the simple solution to this- 
+https://stackoverflow.com/questions/27344435/chrome-favicon-ico-get-request

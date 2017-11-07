@@ -42,13 +42,19 @@ The bots take lot of your sites bandwidth ( if your pages are heavily loaded wit
 ***
 
 ### SEO Tips
-Step 1. Fetch and Render ( Google Tool )
+**Step 1.** Fetch and Render ( Google Tool )
 Force a crawl of google spiders on your site. ( You can give the base url or the direct link to any/all of your pages as well ) . And request to index the page . ( Assuming it meets the google web page quality standards )
 
 ![](https://github.com/tomtillo/PHP-hosting-Lessons/blob/master/fetch_render.JPG)
 
+Note : You can request for 
+* 500 direct pages and 
+* 10 pages **plus** its linked pages  
+to be indexed per month to be indexed by google.
+
 Reference : https://support.google.com/webmasters/answer/6066468
-Step 2. Submit to Google search engine index
+
+**Step 2.** Submit to Google search engine index
 
 ### Redirect problems in Chrome - The nasty favicon.ico call by browser
 Check out the simple solution to this- 
